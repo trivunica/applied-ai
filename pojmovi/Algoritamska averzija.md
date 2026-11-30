@@ -9,7 +9,7 @@ izvor: "Dietvorst, Simmons i Massey, Algorithm aversion: People erroneously avoi
 Algoritamska averzija je [[Problem|problem]] u kome lekar odbacuje preporuke [[Sistem za podršku kliničkom odlučivanju|sistema za podršku kliničkom odlučivanju]] i kada su one u proseku tačnije od njegove procene. To se obično dešava nakon što je video da sistem greši.
 
 ## Primer
-U [[Poliklinika Lipa|Poliklinici Lipa]] sistem je jednom predložio lečenje kod kuće pacijentu koji je posle dva dana hospitalizovan. Lekar opšte prakse od tada ne gleda procenu rizika i odlučuje kao pre uvođenja sistema. Evidencija poliklinike pokazuje da sistem u istom periodu ređe greši od lekara, ali lekar pamti jednu vidljivu grešku sistema, a ne svoje.
+U [[Poliklinika Lipa|Poliklinici Lipa]] sistem je jednom predložio kontrolni snimak za čvor koji se na kontroli pokazao kao maligni. Lekar opšte prakse od tada ne gleda procenu sistema i svaki čvor šalje na CT. Evidencija poliklinike pokazuje da sistem u istom periodu ređe greši od lekara, a bolnica dobija mnogo nepotrebnih uputa za CT. Lekar pamti jednu vidljivu grešku sistema, a ne svoje.
 
 ## Napomene
 - Suprotnost je [[Pristrasnost automatizacije|pristrasnost automatizacije]]. Obe su odstupanja od [[Odgovarajuće oslanjanje|odgovarajućeg oslanjanja]], u suprotnim smerovima.

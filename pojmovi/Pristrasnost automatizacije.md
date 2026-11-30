@@ -9,7 +9,7 @@ izvor: "Goddard, Roudsari i Wyatt, Automation bias: a systematic review of frequ
 Pristrasnost automatizacije je [[Problem|problem]] [[Ljudski nadzor|ljudskog nadzora]] u kome se lekar oslanja na preporuku [[Sistem za podršku kliničkom odlučivanju|sistema za podršku kliničkom odlučivanju]] umesto na sopstvenu procenu. Zbog toga prihvata pogrešnu preporuku ili ne primećuje ono na šta sistem nije upozorio.
 
 ## Primer
-Sistem u [[Poliklinika Lipa|Poliklinici Lipa]] za pacijenta sa upalom pluća procenjuje nizak rizik pogoršanja i predlaže lečenje kod kuće. Pacijent je zbunjen, a taj podatak nije unet u karton, pa ga sistem nije ni video. Lekar prihvata preporuku jer „sistem kaže nizak rizik“, iako bi bez sistema zbog zbunjenosti pacijenta uputio u bolnicu.
+Sistem u [[Poliklinika Lipa|Poliklinici Lipa]] za pacijenta sa malim plućnim čvorom procenjuje nisku verovatnoću malignosti i predlaže kontrolni snimak za tri meseca. Pacijent je pomenuo da u poslednje vreme iskašljava krv, ali taj podatak nije unet u karton, pa ga sistem nije ni video. Lekar prihvata preporuku jer „sistem kaže nizak rizik“, iako bi bez sistema zbog tog simptoma odmah uputio pacijenta na CT.
 
 ## Napomene
 - Javlja se u dva oblika: **greška izvršenja** (lekar prihvati pogrešnu preporuku) i **greška propusta** (lekar ne primeti problem jer sistem nije upozorio).

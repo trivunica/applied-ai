@@ -13,4 +13,4 @@ U [[Poliklinika Lipa|Poliklinici Lipa]] propisivanje klaritromicina pacijentu ko
 
 ## Napomene
 - Izbor između prekidajućeg i neprekidajućeg upozorenja je [[Rešenje|rešenje]] sa cenom. Prekid povećava šansu da lekar vidi preporuku, ali troši njegovo vreme. Previše prekida vodi u [[Zamor od upozorenja|zamor od upozorenja]].
-- Prekidajuće upozorenje treba rezervisati za preporuke čija je [[Cena greške|cena greške]] visoka (opasna interakcija), a ne za informativne napomene.
+- Prekidajuće upozorenje treba rezervisati za preporuke kod kojih je [[Rizik|rizik]] greške visok (opasna interakcija), a ne za informativne napomene.

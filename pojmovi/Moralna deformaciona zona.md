@@ -9,7 +9,7 @@ izvor: "Elish, Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction,
 Moralna deformaciona zona je [[Problem|problem]] u kome odgovornost za grešku sistema u kome odlučuju i čovek i AI tehnologija pada na čoveka, iako je on imao ograničen uvid u rad tehnologije i ograničen uticaj na nju. U kliničkom radu taj čovek je lekar koji radi uz [[Sistem za podršku kliničkom odlučivanju|sistem za podršku kliničkom odlučivanju]].
 
 ## Primer
-Pacijent [[Poliklinika Lipa|Poliklinike Lipa]] sa upalom pluća poslat je na lečenje kod kuće po preporuci sistema, a sutradan je hospitalizovan. Pri razmatranju slučaja odgovornim se smatra samo lekar, jer je on potpisao odluku. Ne razmatra se to što sistem nije prikazao na osnovu čega je procenio nizak rizik. Ne razmatra se ni to što je lekar tog dana imao 40 pacijenata i u proseku sedam minuta po pacijentu.
+Pacijent [[Poliklinika Lipa|Poliklinike Lipa]] sa plućnim čvorom poslat je po preporuci sistema na kontrolni snimak za tri meseca, a na kontroli se ispostavi da je čvor maligni i da je narastao. Pri razmatranju slučaja odgovornim se smatra samo lekar, jer je on potpisao odluku. Ne razmatra se to što sistem nije prikazao na osnovu čega je procenio nizak rizik. Ne razmatra se ni to što je lekar tog dana imao 40 pacijenata i u proseku sedam minuta po pacijentu.
 
 ## Napomene
 - Naziv dolazi od deformacione zone automobila, dela koji upija udar da bi zaštitio ostatak. Ovde čovek „upija“ odgovornost i štiti sistem i njegovog proizvođača.

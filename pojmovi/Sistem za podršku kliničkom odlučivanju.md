@@ -9,7 +9,7 @@ izvor: "Sutton i sar., An overview of clinical decision support systems: benefit
 Sistem za podršku kliničkom odlučivanju je [[Odlučivanje|AI tehnologija odlučivanja]] koja lekaru, u trenutku rada sa konkretnim pacijentom, predlaže ili ocenjuje kliničku akciju (dijagnostički postupak, terapiju, upućivanje) na osnovu podataka tog pacijenta. Konačnu [[Odluka|odluku]] donosi lekar.
 
 ## Primer
-U [[Poliklinika Lipa|Poliklinici Lipa]] sistem za podršku kliničkom odlučivanju je ugrađen u elektronski karton pacijenta. Kada lekar opšte prakse propiše klaritromicin pacijentu sa upalom pluća koji već uzima simvastatin, sistem upozorava na opasnu interakciju lekova i predlaže drugi antibiotik. Isti sistem iz vitalnih znakova i laboratorijskih nalaza procenjuje rizik pogoršanja i predlaže lečenje kod kuće ili hitno upućivanje u bolnicu. Lekar vidi obe preporuke i odlučuje.
+U [[Poliklinika Lipa|Poliklinici Lipa]] sistem za podršku kliničkom odlučivanju je ugrađen u elektronski karton pacijenta. Kada lekar opšte prakse propiše klaritromicin pacijentu koji već uzima simvastatin, sistem upozorava na opasnu interakciju lekova i predlaže drugi antibiotik. Kada radiolog na sistematskom pregledu potvrdi sumnjiv plućni čvor na rendgenskom snimku grudnog koša, isti sistem iz nalaza i podataka pacijenta (godine, pušenje) procenjuje verovatnoću da je čvor maligni i predlaže upućivanje na CT u bolnicu ili kontrolni snimak za tri meseca. Lekar vidi preporuke i odlučuje.
 
 ## Napomene
 - Postoje dve vrste. **Sistemi zasnovani na znanju** primenjuju pravila koja su zapisali stručnjaci (interakcije lekova, alergije, doze). **Sistemi zasnovani na podacima** koriste model naučen iz podataka (procena rizika). Obe vrste su AI tehnologija u smislu baze.
