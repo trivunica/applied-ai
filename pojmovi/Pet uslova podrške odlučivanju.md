@@ -6,10 +6,10 @@ izvor: "Osheroff i sar., Improving Outcomes with Clinical Decision Support: An I
 # Pet uslova podrške odlučivanju (CDS Five Rights)
 
 ## Definicija
-Pet uslova podrške odlučivanju je [[Rešenje|rešenje]] u obliku pet uslova koje preporuka [[Sistem za podršku kliničkom odlučivanju|sistema za podršku kliničkom odlučivanju]] mora da ispuni da bi bila korisna. Preporuka treba da bude prava informacija, upućena pravoj osobi, u pravom obliku, kroz pravi kanal i u pravom trenutku kliničkog rada.
+Pet uslova podrške odlučivanju je [[Rešenje|rešenje]] u obliku pet uslova koje preporuka [[Sistem za podršku kliničkom odlučivanju|sistema za podršku kliničkom odlučivanju]], uključujući upozorenje kao njenu vrstu, mora da ispuni da bi bila korisna. Preporuka treba da bude prava informacija, upućena pravoj osobi, u pravom obliku, kroz pravi kanal i u pravom trenutku kliničkog rada.
 
 ## Primer
-Upozorenje na interakciju klaritromicina i simvastatina u [[Poliklinika Lipa|Poliklinici Lipa]] ispunjava svih pet uslova:
+Upozorenje na interakciju klaritromicina i simvastatina u [[Poliklinika Lipa|Poliklinici Lipa]] je preporuka koja ispunjava svih pet uslova:
 - informacija: interakcija je opasna i predlaže se zamenski antibiotik;
 - osoba: upozorenje dobija lekar koji propisuje lek, a ne laborant;
 - oblik: [[Prekidajuće upozorenje|prekidajuće upozorenje]] sa ponuđenom zamenom;
