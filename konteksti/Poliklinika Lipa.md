@@ -12,6 +12,7 @@ Poliklinika Lipa je izmišljena privatna poliklinika (oko 40 zaposlenih) sa radi
 - **Sistem za medicinske snimke**: čuva rendgenske snimke grudnog koša i druge snimke.
 - **Laboratorijski informacioni sistem**: nalazi krvi i drugih analiza.
 - **Elektronski karton pacijenta**.
+- **Sistem za podršku kliničkom odlučivanju**: deo elektronskog kartona. Pravila upozoravaju na interakcije lekova i alergije pri propisivanju terapije. Model iz radiološkog nalaza i podataka pacijenta procenjuje verovatnoću da je plućni čvor otkriven na sistematskom pregledu maligni i predlaže upućivanje na CT u bolnicu ili kontrolni snimak za tri meseca.
 
 ### Podaci
 - Snimci i nalazi pacijenata.
@@ -36,3 +37,4 @@ Primeri iz medicine za beleške čiji primer ne staje u Orion. Autor beleške ga
 - Generisanje sadržaja: nacrt otpusne liste za pacijenta, sintetički podaci pacijenata (autor: Sava, iz PR-a #2).
 - Ljudski nadzor: lekar pregleda i potvrđuje nalaz pre nego što se saopšti pacijentu (autor: Sava, iz PR-a #2).
 - Analiza sadržaja: detekcija bolesti na rendgenskom snimku grudnog koša (autor: Milica, ako joj zatreba).
+- Odlučivanje: sistem za podršku kliničkom odlučivanju i problemi lekara koji radi uz njega, na primeru pacijenta sa plućnim čvorom sa sistematskog pregleda (autor: Vuk, runda 3).
