@@ -101,7 +101,7 @@ Rizik se računa iz Greške, pa nije njena "sestra". Zato se ne dele pojmovi 50:
 | Neizvesnost (#1) | Karakteristika | Izvor grešaka i rizika, nije sama rizik |
 | Prag odlučivanja (#3) | Rešenje | Granica ocene detekcije. Sidro u osnovi |
 | Prag upozorenja (#1) | Rešenje | Granica verovatnoće predikcije (Odlučivanje). Ne spaja se, čeka poglavlje. U napomeni uputiti na Prag odlučivanja |
-| Kalibracija modela (#3) | Karakteristika | Postupak kalibrisanja je Rešenje |
+| Kalibracija modela (#3, beleška u R3-P3) | Karakteristika | Postupak kalibrisanja je Rešenje |
 | Sintetički podaci (#2) | Rešenje | U drugoj ulozi su izlaz generisanja |
 | Ljudski nadzor, Čovek u petlji (#1) | Rešenje | |
 | Sistem za uzbunjivanje (#3) | Rešenje | |
@@ -113,6 +113,11 @@ Rizik se računa iz Greške, pa nije njena "sestra". Zato se ne dele pojmovi 50:
 | Prekomerno izlaganje resursa (R2-P1) | Problem | Izvor daje više podataka nego što treba, a agent sve unosi u kontekst modela. Okidač je van AI tehnologije |
 | Distribuirano praćenje (R2-P1) | Rešenje | Smanjuje posledicu, ne verovatnoću. Nov Problem: izloženi podaci ostaju u tragu |
 | Veliki jezički model kao evaluator, Praćenje potrošnje tokena, Analiza pojedinačnih koraka (R2-P1) | Evaluacija | U radu i Rešenje |
+| Algoritamska averzija, Gubitak kliničke veštine, Moralna deformaciona zona (R3-P2) | Problem | Okidač je ponašanje ili odgovornost ljudi. Vidi odluku 2026-12-07 o definiciji Problema |
+| Pristrasnost automatizacije (R3-P2) | Problem nastao iz Rešenja | Rešenje je Ljudski nadzor |
+| Kašnjenje u prijavljivanju, Nedovoljno otkrivanje slučajeva (R3-P3) | Problem | Okidač je u podacima i okolini |
+| Curenje podataka (R3-P3) | Problem | Nastaje pri razvoju i evaluaciji, ne u izlazu |
+| Odziv, Specifičnost, Preciznost, Površina ispod ROC krive, Radna tačka (R3-P1) | Metrika uspeha | Odziv i Preciznost su glavni nazivi. Osetljivost i Pozitivna prediktivna vrednost su aliasi (medicinski nazivi) |
 
 Pravilo: Rešenje može da uvede nov Problem (niži prag smanjuje propuštene otkaze, ali povećava lažne uzbune i zamor).
 
@@ -185,6 +190,41 @@ Izlaz nema čvor jer su tri vrste AI tehnologije već podela po izlazu. "Ulaz" i
 | Praćenje potrošnje tokena | Evaluacija |
 | Analiza pojedinačnih koraka | Evaluacija |
 
+**Sidra iz runde 3, prezentacija 1 (detekcija bolesti na snimcima, Miloš), 12 beleški:**
+
+| Sidro | Čvor |
+|---|---|
+| Računarski potpomognuta detekcija | Analiza sadržaja (vrsta Detekcije) |
+| Računarski potpomognuta dijagnoza | Analiza sadržaja (izlaz je Predikcija) |
+| Trijaža snimaka | Analiza sadržaja (izlaz je procena hitnosti, redosled određuje Odluka) |
+| Odziv, Specifičnost, Preciznost, Površina ispod ROC krive | Metrika uspeha |
+| Radna tačka | Metrika uspeha (izbor je Prag odlučivanja, Rešenje) |
+| Prevalencija | Ulaz (svojstvo skupa podataka) |
+| Referentna istina, Evaluacija po podgrupama, Spoljašnja validacija | Evaluacija |
+
+**Sidra iz runde 3, prezentacija 2 (sistem za podršku kliničkom odlučivanju, Vuk), 10 beleški:**
+
+| Sidro | Čvor |
+|---|---|
+| Sistem za podršku kliničkom odlučivanju | AI tehnologija (Odlučivanje, sa čovekom u petlji) |
+| Algoritamska averzija, Gubitak kliničke veštine, Moralna deformaciona zona | Problem |
+| Pristrasnost automatizacije | Problem nastao iz Rešenja (Ljudski nadzor) |
+| Pet uslova podrške odlučivanju, Samostalna procena pre preporuke, Prekidajuće upozorenje | Rešenje |
+| Odgovarajuće oslanjanje | Metrika uspeha (par lekar i sistem) |
+| Poništavanje upozorenja | Odluka (lekara) |
+
+**Sidra iz runde 3, prezentacija 3 (prognoziranje gripa, Bojan), 13 beleški (Prognoza je dodata po komentaru lovca):**
+
+| Sidro | Čvor |
+|---|---|
+| Prognoza, Probabilistička prognoza, Procena trenutnog stanja, Prostorno-vremenska prognoza | Predikcija (Analiza sadržaja) |
+| Mreža mobilnosti, Prostorno-vremenski graf | Ulaz |
+| Grafovska neuronska mreža | AI tehnologija (otvoreno pitanje: sidro ili crna kutija) |
+| Kalibracija modela | Karakteristika |
+| Kašnjenje u prijavljivanju, Nedovoljno otkrivanje slučajeva, Curenje podataka | Problem |
+| Ponovna identifikacija | otvoreno pitanje: rod (Problem samo kada je neovlašćena) |
+| Retrospektivno testiranje | Evaluacija |
+
 
 ## 4. Status svih 103 pojma iz PR-ova
 
@@ -234,8 +274,10 @@ Obrisane beleške ostaju u istoriji commit-ova PR-ova #1, #2 i #3 (grane se ne b
 | Autoenkoder, Greška rekonstrukcije, Isolation Forest, One-Class SVM | CRNA KUTIJA | tehnike detekcije anomalija |
 | R-CNN, Faster R-CNN, SSD, YOLO, DETR, Dvofazni i Jednofazni detektor, NMS, Granični okvir | CRNA KUTIJA | arhitekture. Popraviti naziv fajla `Grani─ìni okvir.md` pre svake upotrebe |
 | Klasifikacija, Detekcija anomalija, Detekcija objekata, Detekcija događaja (tekst, video, zvuk, vreme), Detekcija promena, Detekcija podataka van distribucije, Detekcija zasnovana na pravilima i na udaljenosti, Statistička detekcija anomalija, Detekcija anomalija u vremenskim serijama, Akustička anomalija, Ekstrakcija informacija, Prepoznavanje imenovanih entiteta, Prepoznavanje govora, Događaj, Lokalizacija, Normalno ponašanje | POGLAVLJE | Analiza sadržaja |
-| Preciznost, Odziv, F1 mera, Matrica konfuzije, ROC kriva, Kriva preciznosti i odziva, Preklapanje preko unije, Prosečna preciznost, Srednja prosečna preciznost | POGLAVLJE | Metrika uspeha |
-| Kalibracija modela, Objašnjivost modela | POGLAVLJE | Karakteristika |
+| F1 mera, Matrica konfuzije, ROC kriva, Kriva preciznosti i odziva, Preklapanje preko unije, Prosečna preciznost, Srednja prosečna preciznost | POGLAVLJE | Metrika uspeha |
+| Objašnjivost modela | POGLAVLJE | Karakteristika |
+| Kalibracija modela | OSNOVA (sidro iz R3-P3) | Karakteristika |
+| Preciznost, Odziv | OSNOVA (sidra iz R3-P1) | Metrika uspeha. Medicinski nazivi Pozitivna prediktivna vrednost i Osetljivost su aliasi |
 | Sistem za uzbunjivanje | POGLAVLJE | Rešenje |
 
 ### Zbir

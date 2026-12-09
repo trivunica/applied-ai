@@ -1,7 +1,6 @@
-
 ---
-tip: pojam  
-aliases: [Data leakage]     
+tip: pojam
+aliases: [Data leakage]
 izvor: "Kaufman, S., Rosset, S., Perlich, C. i Stitelman, O. (2012). Leakage in data mining: Formulation, detection, and avoidance. ACM Transactions on Knowledge Discovery from Data, 6(4), Article 15. https://doi.org/10.1145/2382577.2382579"
 ---
 

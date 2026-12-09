@@ -1,7 +1,6 @@
-
 ---
-tip: pojam  
-aliases: [Graph neural network, GNN]    
+tip: pojam
+aliases: [Graph neural network, GNN]
 izvor: "Zhou, J. i dr. (2020). Graph neural networks: A review of methods and applications. AI Open, 1, 57–81. https://doi.org/10.1016/j.aiopen.2021.01.001"
 ---
 

@@ -1,7 +1,6 @@
-
 ---
-tip: pojam  
-aliases: [Re-identification, Reidentification]  
+tip: pojam
+aliases: [Re-identification, Reidentification]
 izvor: "NIST SP 800-188 (2023). De-Identifying Government Datasets: Techniques and Governance. https://doi.org/10.6028/NIST.SP.800-188"
 ---
 

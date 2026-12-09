@@ -1,7 +1,6 @@
-
 ---
-tip: pojam  
-aliases: [Model calibration, Calibration]   
+tip: pojam
+aliases: [Model calibration, Calibration]
 izvor: "Gneiting, T., Balabdaoui, F. i Raftery, A. E. (2007). Probabilistic forecasts, calibration and sharpness. Journal of the Royal Statistical Society: Series B, 69(2), 243–268. https://doi.org/10.1111/j.1467-9868.2007.00587.x"
 ---
 
