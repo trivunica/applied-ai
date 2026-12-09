@@ -1,7 +1,6 @@
-
 ---
-tip: pojam  
-aliases: [Nowcasting, Nowcast]  
+tip: pojam
+aliases: [Nowcasting, Nowcast]
 izvor: "Centers for Disease Control and Prevention (CDC). (2026). Behind the Model: Nowcasting. https://www.cdc.gov/cfa-behind-the-model/php/data-research/nowcasting.html"
 ---
 
@@ -17,7 +16,7 @@ Regionalna epidemiološka služba sa kojom sarađuje [[Poliklinika Lipa]] na kra
 
 ## Napomene
 
-- Za razliku od prognoziranja (forecasting), procena trenutnog stanja odnosi se na sadašnji ili neposredno prethodni period.
+- Za razliku od [[Prognoza|prognoze]] (forecasting), procena trenutnog stanja odnosi se na sadašnji ili neposredno prethodni period.
 - Njena primena može predstavljati [[Rešenje|rešenje]] za ublažavanje posledica [[Kašnjenje u prijavljivanju|kašnjenja u prijavljivanju]].
 - Rezultat može predstavljati [[Ulaz|ulaz]] pri formiranju [[Prostorno-vremenska prognoza|prostorno-vremenske prognoze]].
 - Procene nosi [[Neizvesnost|neizvesnost]], koja se može izraziti prediktivnom raspodelom ili intervalima predikcije. Promena obrazaca kašnjenja može narušiti pouzdanost procene.

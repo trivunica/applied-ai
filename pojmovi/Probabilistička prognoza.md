@@ -1,4 +1,3 @@
-
 ---
 tip: pojam
 aliases: [Probabilistic forecast]
@@ -9,7 +8,7 @@ izvor: "Gneiting, T. i Katzfuss, M. (2014). Probabilistic Forecasting. Annual Re
 
 ## Definicija
 
-Probabilistička prognoza je [[Predikcija|predikcija]] budućeg ishoda koja izražava [[Neizvesnost|neizvesnost]] pomoću raspodele verovatnoće mogućih ishoda.
+Probabilistička prognoza je [[Prognoza|prognoza]] koja izražava [[Neizvesnost|neizvesnost]] pomoću raspodele verovatnoće mogućih ishoda.
 
 ## Primer
 

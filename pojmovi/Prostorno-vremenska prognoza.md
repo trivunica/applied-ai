@@ -1,4 +1,3 @@
-
 ---
 tip: pojam
 aliases: [Spatiotemporal forecast, Spatio-temporal forecast, Spatiotemporal forecasting]
@@ -9,7 +8,7 @@ izvor: "Capone, V., Casolaro, A. i Camastra, F. (2025). Spatio-temporal predicti
 
 ## Definicija
 
-Prostorno-vremenska prognoza je [[Predikcija|predikcija]] budućih vrednosti ili stanja pojave na različitim prostornim lokacijama, uz uvažavanje prostornih i vremenskih zavisnosti u podacima.
+Prostorno-vremenska prognoza je [[Prognoza|prognoza]] budućih vrednosti ili stanja pojave na različitim prostornim lokacijama, uz uvažavanje prostornih i vremenskih zavisnosti u podacima.
 
 ## Primer
 
