@@ -17,3 +17,4 @@ Sistem za vizuelnu kontrolu u fabrici [[Orion Precizni Delovi]] svakom delu dode
 ## Napomene
 
 Pomeranje praga razmenjuje [[Lažno pozitivna detekcija|lažno pozitivne]] i [[Lažno negativna detekcija|lažno negativne]] detekcije. Prag odlučivanja se odnosi na ocenu detekcije ([[Analiza sadržaja]]). Granica verovatnoće predikcije kod [[Odlučivanje|odlučivanja]] je poseban pojam (Prag upozorenja) i nije obrađena u ovoj osnovi.
+Izbor praga određuje [[Radna tačka|radnu tačku]]. Ocenu za sve pragove odjednom pokazuje [[Površina ispod ROC krive]].

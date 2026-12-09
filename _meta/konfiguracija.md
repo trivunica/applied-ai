@@ -27,4 +27,4 @@ Srpski, latinica. Engleski termin u zagradi uz srpski.
 Svi primeri u svim beleškama su u ovom kontekstu.
 
 ## Sekundarni konteksti
-- [[Poliklinika Lipa]]: medicinski primeri koje fabrika ne pokriva (detekcija bolesti, medicinsko odlučivanje, ljudski nadzor u medicini). Koristi se samo kad primer ne staje u Orion.
+- [[Poliklinika Lipa]]: medicinski primeri koje fabrika ne pokriva (detekcija bolesti, medicinsko odlučivanje, ljudski nadzor u medicini, epidemiološko prognoziranje i privatnost zdravstvenih podataka). Koristi se samo kad primer ne staje u Orion.

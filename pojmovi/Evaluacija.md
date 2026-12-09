@@ -13,3 +13,4 @@ Pregled uzorka radnih instrukcija prema tehničkoj dokumentaciji pre puštanja u
 
 ## Napomene
 Evaluacija može obuhvatati automatske kvantitativne metrike kao i stručnu procenu korisnika.
+Vrste i postupci evaluacije u bazi: [[Evaluacija po podgrupama]] (po grupama ulaza), [[Spoljašnja validacija]] (na podacima druge ustanove) i [[Retrospektivno testiranje]] (na istorijskim podacima, uz tada dostupne informacije). Izlaz se poredi sa [[Referentna istina|referentnom istinom]]. Rezultat može biti neopravdano dobar zbog [[Curenje podataka|curenja podataka]].

@@ -15,4 +15,5 @@ Sistem za prediktivno održavanje u fabrici [[Orion Precizni Delovi]] naučen je
 - Ključna reč je *sistematski*. Pojedinačna [[Greška|greška]] nije pristrasnost. Pristrasnost je kada greške za jednu grupu idu u istom smeru.
 - Ovo nije statistička pristrasnost procenjivača (bias–variance), iako se na engleskom isto zove.
 - [[Neuravnoteženost klasa]] je okolnost u podacima (malo primera jedne klase izlaza) koja može da dovede do pristrasnosti. Pristrasnost se odnosi na grupe ulaza, ne na klase izlaza.
-- Preterano oslanjanje čoveka na izlaz sistema (automation bias) je ljudska, a ne modelska pristrasnost. Pominje se u [[Ljudski nadzor|ljudskom nadzoru]].
+- Preterano oslanjanje čoveka na izlaz sistema (automation bias) je ljudska, a ne modelska pristrasnost. Opisana je u [[Pristrasnost automatizacije]], a pominje se i u [[Ljudski nadzor|ljudskom nadzoru]].
+- Otkriva se [[Evaluacija po podgrupama|evaluacijom po podgrupama]].

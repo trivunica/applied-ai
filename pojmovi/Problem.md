@@ -7,7 +7,7 @@ izvor: "Izvor za opšti krovni pojam nije specifično naveden."
 
 ## Definicija
 
-Problem je neželjeno stanje u [[Slučaj korišćenja|slučaju korišćenja]] koje proizlazi iz neke [[Karakteristika|karakteristike]] [[AI tehnologija|AI tehnologije]] i narušava [[Ograničenje|ograničenja]] ili [[Metrika uspeha|metrike uspeha]].
+Problem je neželjeno stanje u [[Slučaj korišćenja|slučaju korišćenja]] koje proizlazi iz neke [[Karakteristika|karakteristike]] [[AI tehnologija|AI tehnologije]] ili iz načina na koji je ona povezana sa okruženjem, ljudima i podacima, ili iz delovanja napadača, i narušava [[Ograničenje|ograničenja]] ili [[Metrika uspeha|metrike uspeha]].
 
 ## Primer
 

@@ -12,6 +12,7 @@ Pojmovi koje publika zna bez definisanja. Nemaju belešku i ne linkuju se. Ne ot
 - nadgledano, nenadgledano i polunadgledano učenje, obeleženi i neobeleženi podaci
 - objekat, obrazac, privatnost, ulaz i izlaz (u opštem smislu)
 - alat (tool), token, protokol, klijent i server
+- graf, čvor grafa i grana grafa (u opštem smislu; Prostorno-vremenski graf i Mreža mobilnosti imaju svoje beleške)
 
 ## Promene konvencija
 - 2026-11-09: **Vrste AI tehnologije** se određuju po izlazu: sadržaj, procena svojstva ulaza, izbor akcije. Jedan sistem može biti više vrsta.
@@ -40,12 +41,26 @@ Pojmovi koje publika zna bez definisanja. Nemaju belešku i ne linkuju se. Ne ot
 - 2026-11-15: **Istek vremena** (timeout), ne "vremensko ograničenje", jer je Ograničenje u bazi uslov slučaja korišćenja. Sam rok se piše opisno: zadati rok, rok za odgovor.
 - 2026-11-25: **AI agent** se koristi u užem smislu: akcije bira veliki jezički model. Po ISO/IEC 22989 (3.1.1) agent je svaki sistem koji opaža okruženje i deluje radi cilja, pa i regulator ili program za šah, a takvi sistemi ovde nisu AI agenti.
 - 2026-11-25: **Petlja bez napretka**, ne "beskonačna agentska petlja". Problem određuje izostanak napretka, a ne izostanak uslova zaustavljanja, a takva petlja se u praksi prekine spolja: uslovom zaustavljanja, ručno ili kada se potroše resursi. Stari naziv i *infinite loop* ostaju aliasi.
+- 2026-12-07: **Problem** obuhvata i stanja koja proizlaze iz načina na koji je AI tehnologija povezana sa okruženjem, ljudima i podacima, kao i iz delovanja napadača (istek vremena alata, algoritamska averzija, kašnjenje u prijavljivanju, trovanje podataka). Definicija u `Problem.md` je proširena. Zatvara pitanje o posebnoj vrsti Problema. Ako se pokaže potreba, vrsta se uvodi naknadno.
+- 2026-12-07: **Odziv** (alias osetljivost, recall, sensitivity) i **Preciznost** (alias pozitivna prediktivna vrednost, PPV, precision) su glavni nazivi, jer su ustaljeni u mašinskom učenju i već se koriste u Orionu i arhitekturi. U medicinskim primerima piše se osetljivost i pozitivna prediktivna vrednost, a link vodi na ove beleške. **Specifičnost** je zasebna beleška.
+- 2026-12-07: **Preporuka** sistema za podršku kliničkom odlučivanju je odluka sistema koja čeka odobrenje lekara (Čovek u petlji). **Upozorenje** je vrsta preporuke. Izvršena odluka je lekarova ako on preporuku odbaci i izabere drugu akciju.
+- 2026-12-07: **Trijaža snimaka** je Analiza sadržaja: izlaz je procena hitnosti, a redosled čitanja određuje odluka radiologa ili pravilo liste čitanja. Ako bi sistem sam menjao redosled bez čoveka, taj korak bi bio Odlučivanje.
+- 2026-12-07: **Referentna istina** za negativne slučajeve je slabija nego za pozitivne (pregled nije potvrda), pa odziv može biti precenjen.
+- 2026-12-07: **Prognoza** je predikcija budućeg perioda i ima zasebnu belešku. Probabilistička i Prostorno-vremenska prognoza su njene vrste, a Procena trenutnog stanja se razlikuje po periodu na koji se odnosi.
+- 2026-12-07: Alias "kalibrisano poverenje" (Odgovarajuće oslanjanje) nije Kalibracija modela. Prvo se odnosi na poverenje lekara, drugo na verovatnoće koje model iskazuje.
+- 2026-12-09: **Graf, čvor grafa i grana grafa** su pretpostavljeni pojmovi, po predlogu Bojana. Mreža mobilnosti i Prostorno-vremenski graf su grafovske strukture koje služe kao Ulaz, a Grafovska neuronska mreža je model koji ih obrađuje.
+- 2026-12-07: Beleške iz runde 3 su pregledane kao celina. Svi nazivi fajlova su u NFC obliku (tri fajla iz runde 2 su bila razložena).
 
 ## Otvorena pitanja
 - Srpski termin za "činjenična ispravnost" (factuality) nije ustaljen.
 - Kardinalnost Problem i Slučaj korišćenja (N:M) sa table nije sigurna.
 - Izvori za AI tehnologiju (OECD, EU AI Act čl. 3, ISO/IEC 22989), Rizik (NIST AI 100-1, ISO 31073), Neizvesnost i Ljudski nadzor treba proveriti pre upisa u `izvor`.
 - Prag odlučivanja trenutno pokriva samo ocenu detekcije. Da li ga proširiti na verovatnoću predikcije ili ostaviti Prag upozorenja kao poseban pojam.
+- Srpski termini za Nedovoljno otkrivanje slučajeva (under-ascertainment) i Procenu trenutnog stanja (nowcasting) nisu ustaljeni.
 - Srpski termin za multi-agent system nije ustaljen: višeagentski ili multiagentski. Baza zasad koristi višeagentski.
 - Obrazac orkestrator i izvršioci (orchestrator-workers) Anthropic (2024) svrstava u tokove rada, a po definiciji ove baze bliži je AI agentu, jer model sam deli zadatak.
-- Istek vremena alata i Prekomerno izlaganje resursa imaju okidač van AI tehnologije (spor ERP, server koji daje previše podataka) i vise direktno ispod Problema, kao Promena raspodele podataka. Da li za takve probleme uvesti posebnu vrstu Problema?
+- Validacija: Spoljašnja validacija (R3-P1) koristi reč za proveru na podacima druge ustanove, a arhitektura planira Validaciju kao vrstu Evaluacije uz razgraničenje od skupa za validaciju u mašinskom učenju. Razgraničiti pre pisanja beleške Validacija.
+- Grafovska neuronska mreža: da li je sidro (opisani su ulaz i izlaz, kao kod Velikog jezičkog modela) ili crna kutija (kao arhitekture detektora).
+- Ponovna identifikacija je Problem samo kada je neovlašćena. Odrediti rod.
+- Računarski potpomognuta dijagnoza (R3-P1) i Sistem za podršku kliničkom odlučivanju (R3-P2) oba procenjuju malignost plućnog čvora. Da li CDSS koristi izlaz CADx kao ulaz ili su to dva sistema.
+- Srpski termin za moralnu deformacionu zonu nije ustaljen. Izvor beleške Referentna istina treba proveriti (STARD 2015, formulacija).
