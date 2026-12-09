@@ -13,3 +13,8 @@ Zamor od upozorenja je [[Problem]] koji nastaje kao posledica [[Rešenje|rešenj
 ## Primer
 
 Ako sistem za vizuelnu kontrolu u fabrici [[Orion Precizni Delovi]] svakodnevno šalje veliki broj upozorenja, među kojima su mnoga lažna, kontrolor kvaliteta može početi da ih ignoriše ili obrađuje površno, zbog čega postoji mogućnost da previdi stvarni defekt.
+
+## Napomene
+- Prekid pri svakom upozorenju vodi u zamor, pa se prekidi čuvaju za visok rizik ([[Prekidajuće upozorenje]]).
+- Posledica je neopravdano [[Poništavanje upozorenja|poništavanje upozorenja]].
+- Upozorenje treba da ispuni [[Pet uslova podrške odlučivanju|pet uslova]] da bi bilo korisno.

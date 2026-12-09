@@ -4,7 +4,7 @@ uloga: sekundarni
 ---
 # Poliklinika Lipa
 
-Poliklinika Lipa je izmišljena privatna poliklinika (oko 40 zaposlenih) sa radiologijom, laboratorijom i ordinacijama opšte prakse. Koristi se kao sekundarni kontekst za primere koje fabrika ne pokriva dobro: detekciju bolesti, medicinsko odlučivanje i ljudski nadzor tamo gde greška ima ozbiljne posledice. Sve brojke u primerima su izmišljene.
+Poliklinika Lipa je izmišljena privatna poliklinika (oko 40 zaposlenih) sa radiologijom, laboratorijom i ordinacijama opšte prakse. Koristi se kao sekundarni kontekst za primere koje fabrika ne pokriva dobro: detekciju bolesti, medicinsko odlučivanje, ljudski nadzor, epidemiološko prognoziranje i privatnost zdravstvenih podataka tamo gde greška ima ozbiljne posledice. Sve brojke u primerima su izmišljene.
 
 ## Elementi
 
@@ -12,12 +12,14 @@ Poliklinika Lipa je izmišljena privatna poliklinika (oko 40 zaposlenih) sa radi
 - **Sistem za medicinske snimke**: čuva rendgenske snimke grudnog koša i druge snimke.
 - **Laboratorijski informacioni sistem**: nalazi krvi i drugih analiza.
 - **Elektronski karton pacijenta**.
-- **Sistem za prognoziranje aktivnosti gripa**: sistem regionalne epidemiološke službe koji iz agregiranih epidemioloških podataka i podataka o mobilnosti stanovništva formira prognoze nedeljnog broja prijavljenih slučajeva gripa po geografskim područjima, uz iskazivanje neizvesnosti.
+- **Sistem za analizu snimaka**: nad sistemom za medicinske snimke. Na rendgenskim snimcima grudnog koša označava sumnjiva mesta, procenjuje verovatnoću da je uočeni čvor maligni i procenjuje hitnost snimaka. Nalaz postavlja radiolog (autor: Miloš, runda 3).
 - **Sistem za podršku kliničkom odlučivanju**: deo elektronskog kartona. Pravila upozoravaju na interakcije lekova i alergije pri propisivanju terapije. Model iz radiološkog nalaza i podataka pacijenta procenjuje verovatnoću da je plućni čvor otkriven na sistematskom pregledu maligni i predlaže upućivanje na CT u bolnicu ili kontrolni snimak za tri meseca.
+- **Sistem za prognoziranje aktivnosti gripa**: sistem regionalne epidemiološke službe koji iz agregiranih epidemioloških podataka i podataka o mobilnosti stanovništva formira prognoze nedeljnog broja prijavljenih slučajeva gripa po geografskim područjima, uz iskazivanje neizvesnosti.
 
 ### Podaci
 - Snimci i nalazi pacijenata.
 - Istorija bolesti i terapije.
+- Referentne oznake za snimke: konsenzus dvojice radiologa, a za sumnjive čvorove nalaz biopsije (autor: Miloš, runda 3).
 - Agregirani nedeljni brojevi prijavljenih slučajeva gripa po geografskim područjima i nedelji dijagnoze, sa istorijskim verzijama izveštaja i vremenom njihove dostupnosti.
 - Agregirani podaci o kretanju stanovništva između geografskih područja. Za kontrolisanu proveru privatnosti razmatraju se sintetički individualni lokacijski zapisi.
 
@@ -26,18 +28,20 @@ Poliklinika Lipa je izmišljena privatna poliklinika (oko 40 zaposlenih) sa radi
 - Lekar opšte prakse.
 - Laborant.
 - Pacijent.
-- Epidemilog u regionalnoj epidemiološkoj službi.
+- Epidemiolog u regionalnoj epidemiološkoj službi.
 - Rukovodilac poliklinike.
 
 ### Procesi
 - Snimanje i očitavanje snimaka.
 - Postavljanje dijagnoze i izbor terapije.
+- Sistematski pregled radnika sa rendgenskim snimkom grudnog koša (autor: Miloš, runda 3).
 - Dostavljanje epidemioloških podataka regionalnoj epidemiološkoj službi, koja ih objedinjuje sa podacima drugih ustanova.
 - Prognoziranje aktivnosti gripa i korišćenje prognoza kao jednog od ulaza pri planiranju termina za preglede i zdravstvenih kapaciteta poliklinike.
 
 ### Spoljni subjekti
 - Zdravstveno osiguranje.
 - Bolnica kojoj se upućuju teži slučajevi.
+- Druge zdravstvene ustanove, sa drugim aparatima, na čijim se snimcima sistem za analizu snimaka proverava pre uvođenja (autor: Miloš, runda 3).
 - Regionalna epidemiološka služba koja prikuplja podatke od više zdravstvenih ustanova, formira prognoze i dostavlja ih poliklinici.
 
 ## Sekundarni primeri
@@ -47,3 +51,4 @@ Primeri iz medicine za beleške čiji primer ne staje u Orion. Autor beleške ga
 - Analiza sadržaja: detekcija bolesti na rendgenskom snimku grudnog koša (autor: Milica, ako joj zatreba).
 - Odlučivanje: sistem za podršku kliničkom odlučivanju i problemi lekara koji radi uz njega, na primeru pacijenta sa plućnim čvorom sa sistematskog pregleda (autor: Vuk, runda 3).
 - Analiza sadržaja: prostorno-vremensko prognoziranje aktivnosti gripa korišćenjem grafovskih neuronskih mreža, pouzdanost i privatnost epidemioloških podataka i evaluacija prognoza (autor: Bojan, runda 3).
+- Analiza sadržaja: računarski potpomognuta detekcija, dijagnoza i trijaža snimaka, metrike detekcije (osetljivost, specifičnost, radna tačka) i spoljašnja validacija, na primeru sistematskog pregleda radnika (autor: Miloš, runda 3).

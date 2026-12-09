@@ -16,3 +16,4 @@ Sistem u [[Poliklinika Lipa|Poliklinici Lipa]] za pacijenta sa malim plućnim č
 - Problem nastaje iz [[Rešenje|rešenja]]. Bez sistema ga ne bi bilo, pa uvođenje CDSS-a može da pogorša odluke koje je lekar ranije donosio dobro.
 - Razlikuje se od [[Pristrasnost|pristrasnosti]] modela. Ovde sistematski greši čovek, a ne model.
 - Suprotnost je [[Algoritamska averzija|algoritamska averzija]]. Cilj je [[Odgovarajuće oslanjanje|odgovarajuće oslanjanje]].
+- Ublažava se [[Samostalna procena pre preporuke|samostalnom procenom pre preporuke]].

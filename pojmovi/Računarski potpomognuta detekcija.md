@@ -12,4 +12,4 @@ Računarski potpomognuta detekcija je vrsta [[Detekcija|detekcije]] u kojoj sist
 Sistem u Poliklinici Lipa uokviri zasenčenu oblast na desnom plućnom krilu na rendgenskom snimku grudnog koša. Radiolog pregleda označeno mesto i potvrdi ili odbaci nalaz.
 
 ## Napomene
-Prema opisu FDA, takav sistem nije namenjen trijaži niti predlaganju dijagnoze. Razlikuje se od [[Računarski potpomognuta dijagnoza|računarski potpomognute dijagnoze]], koja procenjuje prirodu već uočenog nalaza.
+Prema opisu FDA, takav sistem nije namenjen [[Trijaža snimaka|trijaži]] niti predlaganju dijagnoze. Razlikuje se od [[Računarski potpomognuta dijagnoza|računarski potpomognute dijagnoze]], koja procenjuje prirodu već uočenog nalaza.

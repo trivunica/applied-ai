@@ -15,3 +15,4 @@ Odgovarajuće oslanjanje je [[Metrika uspeha|metrika uspeha]] saradnje lekara i 
 - Metrika se računa nad parom lekar i sistem, ne nad sistemom. Tačan sistem uz lekara koji se ne oslanja odgovarajuće ne donosi korist pacijentu.
 - Odstupanje u jednom smeru je pristrasnost automatizacije, a u drugom [[Algoritamska averzija|algoritamska averzija]].
 - Brojke u primeru su izmišljene.
+- Alias "kalibrisano poverenje" nije [[Kalibracija modela]]: ovde se kalibriše poverenje lekara, a tamo verovatnoće koje model iskazuje.

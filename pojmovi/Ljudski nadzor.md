@@ -14,4 +14,5 @@ Sistem za prediktivno održavanje u fabrici [[Orion Precizni Delovi]] predlaže 
 ## Napomene
 - Prisustvo čoveka u procesu nije isto što i ljudski nadzor. Nadzor traži razumevanje, vreme i ovlašćenje da se izlaz odbaci.
 - Ljudski nadzor ima više oblika, na primer [[Čovek u petlji|čoveka u petlji]], koji odobrava svaku odluku.
-- Posebna opasnost je preterano oslanjanje na izlaz sistema (automation bias), koje nadzor mora da umanji.
+- Posebna opasnost je preterano oslanjanje na izlaz sistema ([[Pristrasnost automatizacije|automation bias]]), koje nadzor mora da umanji.
+- Nadzor bez vremena i uvida postaje formalnost, a odgovornost ipak pada na čoveka ([[Moralna deformaciona zona]]).

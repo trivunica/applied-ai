@@ -13,3 +13,4 @@ Radiolog u Poliklinici Lipa uočio je čvor na snimku grudnog koša. Sistem za t
 
 ## Napomene
 Za razliku od [[Računarski potpomognuta detekcija|detekcije]], sistem ne traži nalaz, nego ocenjuje onaj koji je već pronađen.
+Procena malignosti čvora može biti ulaz u [[Sistem za podršku kliničkom odlučivanju]], koji lekaru predlaže upućivanje na CT ili kontrolni snimak.
