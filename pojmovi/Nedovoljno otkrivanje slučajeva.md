@@ -1,7 +1,6 @@
-
 ---
-tip: pojam   
-aliases: [Under-ascertainment]  
+tip: pojam
+aliases: [Under-ascertainment]
 izvor: "Gibbons, C. L. i dr. (2014). Measuring underreporting and under-ascertainment in infectious disease datasets: a comparison of methods. BMC Public Health, 14, 147. https://doi.org/10.1186/1471-2458-14-147"
 ---
 
@@ -9,7 +8,7 @@ izvor: "Gibbons, C. L. i dr. (2014). Measuring underreporting and under-ascertai
 
 ## Definicija
 
-Nedovoljno otkrivanje slučajeva je pojava u kojoj deo stvarnih slučajeva oboljenja nije obuhvaćen epidemiološkim nadzorom zasnovanim na podacima zdravstvenih ustanova jer oboleli ne traže zdravstvenu pomoć, što može predstavljati [[Problem|problem]] pri primeni [[AI tehnologija|AI tehnologije]] za procenu stvarne aktivnosti bolesti.
+Nedovoljno otkrivanje slučajeva je pojava u kojoj deo stvarnih slučajeva oboljenja nije obuhvaćen epidemiološkim nadzorom zasnovanim na podacima zdravstvenih ustanova jer oboleli ne traže zdravstvenu pomoć, što je [[Problem|problem]] pri primeni [[AI tehnologija|AI tehnologije]] za procenu stvarne aktivnosti bolesti.
 
 ## Primer
 

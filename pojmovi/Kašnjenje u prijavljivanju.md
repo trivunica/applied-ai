@@ -1,7 +1,6 @@
-
 ---
-tip: pojam  
-aliases: [Reporting delay, Reporting lag]   
+tip: pojam
+aliases: [Reporting delay, Reporting lag]
 izvor: "Centers for Disease Control and Prevention (CDC). (2026). Behind the Model: Nowcasting. https://www.cdc.gov/cfa-behind-the-model/php/data-research/nowcasting.html"
 ---
 
@@ -9,7 +8,7 @@ izvor: "Centers for Disease Control and Prevention (CDC). (2026). Behind the Mod
 
 ## Definicija
 
-Kašnjenje u prijavljivanju je vremenski razmak između nastanka posmatranog događaja i trenutka kada podatak o njemu postane dostupan sistemu kojem se događaj prijavljuje, što može predstavljati [[Problem|problem]] pri primeni [[AI tehnologija|AI tehnologije]] zbog privremene nepotpunosti njenog [[Ulaz|ulaza]].
+Kašnjenje u prijavljivanju je vremenski razmak između nastanka posmatranog događaja i trenutka kada podatak o njemu postane dostupan sistemu kojem se događaj prijavljuje, što je [[Problem|problem]] pri primeni [[AI tehnologija|AI tehnologije]] zbog privremene nepotpunosti njenog [[Ulaz|ulaza]].
 
 ## Primer
 
@@ -21,5 +20,5 @@ Kašnjenje u prijavljivanju je vremenski razmak između nastanka posmatranog dog
 - Nastaje nezavisno od AI tehnologije i može povećati [[Neizvesnost|neizvesnost]] predikcije.
 - Razlikuje se od [[Nedovoljno otkrivanje slučajeva|nedovoljnog otkrivanja slučajeva]], kod kojeg deo obolelih ne dolazi u kontakt sa zdravstvenim sistemom.
 - Nepotpunost najnovijih podataka može stvoriti prividan utisak opadanja aktivnosti bolesti.
-- [[Procena trenutnog stanja]] može ublažiti posledica kašnjenja.
+- [[Procena trenutnog stanja]] može ublažiti posledice kašnjenja.
 - Pri [[Retrospektivno testiranje|retrospektivnom testiranju]] korišćenje naknadno prostiglih podataka kao tada dostupnog ulaza može dovesti do [[Curenje podataka|curenja podataka]].

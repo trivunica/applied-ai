@@ -16,4 +16,4 @@ Model u Poliklinici Lipa svakom snimku grudnog koša dodeljuje skor od 0 do 1. A
 
 ## Napomene
 
-Vrednost 1,0 znači savršeno razlikovanje, a 0,5 pogađanje. Ne zavisi od praga, pa ne govori o [[Radna tačka|radnoj tački]], niti o [[Pozitivna prediktivna vrednost|pozitivnoj prediktivnoj vrednosti]], koja zavisi od [[Prevalencija|prevalencije]]. ROC kriva prikazuje [[Osetljivost|osetljivost]] i [[Specifičnost|specifičnost]] za sve pragove. Pad površine na podacima iz druge ustanove vidi u [[Spoljašnja validacija|spoljašnjoj validaciji]].
+Vrednost 1,0 znači savršeno razlikovanje, a 0,5 pogađanje. Ne zavisi od praga, pa ne govori o [[Radna tačka|radnoj tački]], niti o [[Preciznost|pozitivnoj prediktivnoj vrednosti]], koja zavisi od [[Prevalencija|prevalencije]]. ROC kriva prikazuje [[Odziv|osetljivost]] i [[Specifičnost|specifičnost]] za sve pragove. Pad površine na podacima iz druge ustanove vidi u [[Spoljašnja validacija|spoljašnjoj validaciji]].

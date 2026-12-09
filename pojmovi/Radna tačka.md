@@ -8,7 +8,7 @@ izvor: "FDA, Computer-Assisted Detection Devices Applied to Radiology Images and
 
 ## Definicija
 
-Radna tačka je par vrednosti osetljivosti i specifičnosti koji sistem ostvaruje pri izabranom [[Prag odlučivanja|pragu odlučivanja]].
+Radna tačka je [[Metrika uspeha|metrika uspeha]] detekcije: par vrednosti osetljivosti i specifičnosti koji sistem ostvaruje pri izabranom [[Prag odlučivanja|pragu odlučivanja]].
 
 ## Primer
 
