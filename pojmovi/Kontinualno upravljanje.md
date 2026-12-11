@@ -12,7 +12,7 @@ Kontinualno upravljanje je [[Karakteristika|karakteristika]] [[AI tehnologija|AI
 Politika upravljanja AGV vozilom u fabrici [[Orion Precizni Delovi]] svakih 100 ms bira brzinu vozila između 0 i 1,2 m/s i ugao skretanja između -30 i 30 stepeni. Za razliku od sistema za raspoređivanje transporta, koji posle završenog zadatka bira jedan od nekoliko zahteva, ova politika u jednoj vožnji do mašine izabere više stotina akcija.
 
 ## Napomene
-- Zbog učestalosti odlučivanja čovek ne može da odobrava svaku akciju. [[Ljudski nadzor|Ljudski nadzor]] ovde znači mogućnost zaustavljanja i ograničenja koja važe nezavisno od politike, a ne odobravanje pojedinačnih akcija (vidi [[Bezbednosni filter akcija]]).
-- Kontinualno upravljanje je ono što učenje potkrepljivanjem u robotici razlikuje od odlučivanja o redosledu zadataka: greška jedne akcije je mala, ali se greške u nizu nagomilavaju u fizičkom kretanju vozila.
+- Zbog učestalosti odlučivanja čovek ne može da odobrava svaku akciju. [[Ljudski nadzor|Ljudski nadzor]] se ovde svodi na mogućnost zaustavljanja i na ograničenja koja važe nezavisno od politike, jer čovek ne može da odbaci ili odobri svaku akciju koja se bira na 100 ms (vidi [[Bezbednosni filter akcija]]).
+- Kontinualno upravljanje je jedna od karakteristika po kojima se robotske primene učenja potkrepljivanjem razlikuju od odlučivanja o redosledu zadataka: odluke su česte i neposredno određuju fizičko kretanje vozila.
 - Algoritmi učenja prilagođeni diskretnim akcijama (na primer Deep Q-Network) ne mogu direktno da se primene na ovakve zadatke, a pretvaranje neprekidnog opsega u konačan skup akcija gubi strukturu opsega i brzo uvećava broj akcija.
-- Politika koja bira iz neprekidnog opsega zahteva mnogo više iskustva nego izbor među nekoliko zahteva ([[Efikasnost uzoraka|efikasnost uzoraka]]).
+- Česte odluke znače veliki broj koraka po vožnji, pa je za učenje potrebno mnogo iskustva ([[Efikasnost uzoraka|efikasnost uzoraka]]).

@@ -25,7 +25,7 @@ Orion Precizni Delovi je izmišljena srednja fabrika (oko 120 zaposlenih) koja p
 - **Simulator unutrašnjeg transporta**: programski model hale napravljen iz zapisa o transportu (raspored hale, brzina vozila, trajanje utovara i istovara, potrošnja baterije, učestalost zahteva po mašini). Služi za učenje i proveru politike raspoređivanja.
 - **Skladište**: sirovina (čelične šipke) i gotovih delova.
 - **Brojila električne energije**: po proizvodnim halama.
-- **Upravljač kretanjem AGV vozila**: politika naučena učenjem potkrepljivanjem koja vozilu zadaje brzinu i ugao skretanja svakih 100 ms dok vozi do mašine koju je izabrao sistem za raspoređivanje transporta. Uči u simulatoru hale, a zatim se fino podešava na stvarnom vozilu. Pod hale je mestimično mokar od rashladne tečnosti, a u delu hale rade ljudi.
+- **Upravljač kretanjem AGV vozila**: politika naučena učenjem potkrepljivanjem koja vozilu zadaje brzinu i ugao skretanja svakih 100 ms dok vozi do mašine koju je izabrao sistem za raspoređivanje transporta. Uči u fizičkom simulatoru hale (trenje poda, senzori), koji je zaseban od simulatora unutrašnjeg transporta, a zatim se fino podešava na stvarnom vozilu. Pod hale je mestimično mokar od rashladne tečnosti, a u delu hale rade ljudi.
 
 ### Podaci
 - Očitavanja vibracija i temperature po mašini.
