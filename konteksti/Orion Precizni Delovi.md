@@ -25,6 +25,7 @@ Orion Precizni Delovi je izmišljena srednja fabrika (oko 120 zaposlenih) koja p
 - **Simulator unutrašnjeg transporta**: programski model hale napravljen iz zapisa o transportu (raspored hale, brzina vozila, trajanje utovara i istovara, potrošnja baterije, učestalost zahteva po mašini). Služi za učenje i proveru politike raspoređivanja.
 - **Skladište**: sirovina (čelične šipke) i gotovih delova.
 - **Brojila električne energije**: po proizvodnim halama.
+- **Upravljač kretanjem AGV vozila**: politika naučena učenjem potkrepljivanjem koja vozilu zadaje brzinu i ugao skretanja svakih 100 ms dok vozi do mašine koju je izabrao sistem za raspoređivanje transporta. Uči u simulatoru hale, a zatim se fino podešava na stvarnom vozilu. Pod hale je mestimično mokar od rashladne tečnosti, a u delu hale rade ljudi.
 
 ### Podaci
 - Očitavanja vibracija i temperature po mašini.
@@ -101,6 +102,12 @@ Kada sistem za prediktivno održavanje upozori na rizik otkaza ili operater prij
 - Korisnik: rukovodilac održavanja.
 - Ograničenja: sistem sme samo da čita podatke, i to samo one potrebne za dijagnostiku; nalog postaje važeći tek kada ga rukovodilac odobri; jedna analiza sme da potroši najviše 300.000 tokena.
 - Metrike uspeha: tehnička ispravnost dijagnoze i predložene procedure prema tehničkoj dokumentaciji i evidenciji otkaza; broj tokena potrošenih po analizi.
+
+### Vožnja AGV vozila do mašine (odlučivanje, učenje potkrepljivanjem)
+Kada sistem za raspoređivanje transporta izabere zadatak, upravljač kretanjem vozi AGV do mašine: svakih 100 ms bira brzinu i ugao skretanja. Politiku uči u simulatoru hale, a zatim se fino podešava na stvarnom vozilu. Sigurnosni skener ostaje nezavisan od nje.
+- Korisnik: rukovodilac skladišta.
+- Ograničenja: u zoni u kojoj rade ljudi vozilo sme najviše 0,5 m/s; ako se osoba nađe na manje od 1,5 m, vozilo mora da stane; tokom smene vozilo ne sme da isprobava nova ponašanja.
+- Metrike uspeha: vreme vožnje do mašine; broj kršenja bezbednosnih ograničenja na 1.000 pređenih metara.
 
 ### Raspoređivanje unutrašnjeg transporta (odlučivanje, učenje potkrepljivanjem)
 Sistem za raspoređivanje transporta posle svakog završenog zadatka bira sledeću akciju AGV vozila. Politika je naučena učenjem potkrepljivanjem u simulatoru unutrašnjeg transporta, jer niko ne zna unapred koji je redosled najbolji, pa nema primera ispravnih odluka za nadgledano učenje. Uz pravilo "prvi prijavljen, prvi uslužen" mašine su stajale prosečno 46 minuta po smeni čekajući materijal. Naučena politika je u simulatoru dala 18 minuta, u prvoj nedelji u hali 31 minut, a posle dopune simulatora zakrčenjem prolaza pri smeni smena 22 minuta.
