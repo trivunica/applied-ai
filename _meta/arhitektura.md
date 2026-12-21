@@ -239,6 +239,19 @@ Izlaz nema čvor jer su tri vrste AI tehnologije već podela po izlazu. "Ulaz" i
 | Model otvorenih težina | AI tehnologija (vrsta Velikog jezičkog modela; lokalno izvršavanje je Rešenje za Izlaganje podataka spoljnom pružaocu) |
 | Poverljivo računarstvo | Rešenje za Izlaganje podataka spoljnom pružaocu |
 
+**Sidra (Veštačka inteligencija u digitalnom blizancu, Vesna), 9 beleški.** Nastavak teme Digitalni blizanac: gde u blizancu radi AI i kako se proverava da li mu se može verovati.
+
+| Sidro | Čvor |
+|---|---|
+| Hibridni model, Zamenski model | AI tehnologija (Analiza sadržaja) |
+| Asimilacija podataka | Analiza sadržaja (izlaz je Procena trenutnog stanja) |
+| Detekcija anomalija | Detekcija (Analiza sadržaja); iz statusa POGLAVLJE prelazi u osnovu |
+| Ekstrapolacija | Nedostatak |
+| Neslaganje modela i stvarnosti | Problem (Jaz između simulacije i stvarnosti je njegova posledica kada se u modelu uči politika) |
+| Prenosno učenje | Rešenje (nov Problem: negativni prenos) |
+| Asimetrična metrika greške | Metrika uspeha |
+| Kontinuirana validacija | Evaluacija |
+
 
 ## 4. Status svih 103 pojma iz PR-ova
 
@@ -345,5 +358,22 @@ Ako neki korak traži pojam koji nije u osnovi, ili taj pojam fali, ili korak sp
 | Evaluacija | Veliki jezički model kao evaluator (43 od 50 ocena kao kod rukovodioca), praćenje potrošnje tokena (sa 90.000 na 40.000 po analizi), analiza pojedinačnih koraka (greška u koraku koordinacionog agenta) |
 
 Lanac D tri puta pokazuje pravilo da Rešenje može da uvede nov Problem.
+
+### Lanac E (runda 4): digitalni blizanac vretena CNC-07
+
+| Pojam | E. Veštačka inteligencija u digitalnom blizancu vretena |
+|---|---|
+| AI tehnologija | Hibridni model (temperatura kućišta), zamenski model (scenariji), asimilacija podataka (istrošenost ležaja), detekcija anomalija (rezidual vibracija) |
+| Ulaz | Modalitet: vremenska serija vibracija i temperature; parametri scenarija (brzina, opterećenje) |
+| Karakteristika | Mogućnost: procena stanja koje nijedan senzor ne meri. Nedostatak: ekstrapolacija van opsega 6.000–12.000 o/min. Neizvesnost: istrošenost 63% uz raspon |
+| Slučaj korišćenja | Prediktivno održavanje vretena (rukovodilac održavanja); provera scenarija pre sastanka (planer proizvodnje) |
+| Ograničenje | Jedno rezervno vreteno; servis za deset dana; zamenski model se ne koristi van opsega učenja |
+| Metrika uspeha | Asimetrična metrika greške procene preostalog veka; funkcija cilja |
+| Problem, Greška | Neslaganje modela i stvarnosti (4 °C na 12.000 o/min); blizanac nastavlja od pogrešnog stanja posle zamene vretena |
+| Rizik | Verovatnoća da vreteno otkaže pre procenjenog roka puta 9.200 EUR |
+| Rešenje | Hibridni model; prenosno učenje sa CNC-09 i simuliranih otkaza (nov Problem: negativni prenos); upozorenje i puna simulacija van opsega; čovek u petlji (rukovodilac odobrava zamenu) |
+| Evaluacija | Kontinuirana validacija: nedeljno poređenje predikcija i merenja, kalibracija intervala preostalog veka, ponovna provera posle zamene vretena |
+
+Lanac E pokazuje da AI u blizancu ne zamenjuje model zasnovan na fizici, nego ga ispravlja, ubrzava i dopunjuje. Ko odlučuje zavisi od učestalosti odluke: zamenu vretena odobrava čovek, a brze odluke (kao u Kontinualnom upravljanju) nadzire se ograničenjima.
 
 ---

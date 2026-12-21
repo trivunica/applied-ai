@@ -14,6 +14,7 @@ Orion Precizni Delovi je izmišljena srednja fabrika (oko 120 zaposlenih) koja p
 - **Sistem za praćenje proizvodnje**: beleži stanje mašina i napredak naloga.
 - **ERP sistem**: proizvodni nalozi, zalihe, nabavka, fakture, ugovori, troškovi proizvodnje i kadrovska evidencija.
 - **Sistem za prediktivno održavanje**: iz senzorskih očitavanja procenjuje verovatnoću otkaza vretena u narednih deset dana i predlaže intervenciju.
+- **Digitalni blizanac vretena**: virtuelni model vretena CNC-07 koji se ažurira očitavanjima vibracija i temperature. Sadrži model zasnovan na fizici koji iz brzine obrtaja i opterećenja računa temperaturu kućišta, hibridni model koji ispravlja grešku tog modela, procenu istrošenosti ležaja dobijenu asimilacijom podataka, procenu preostalog korisnog veka i zamenski model naučen na 2.000 pokretanja detaljne simulacije vretena (jedno pokretanje traje 40 minuta), za brzine od 6.000 do 12.000 obrtaja u minuti. Procene daje sistemu za prediktivno održavanje, a ne upravlja mašinom (runda 4).
 - **Linija za vizuelnu kontrolu**: kamere nad izlaznom trakom.
 - **Sistem za tehničku dokumentaciju**: crteži, radne instrukcije i CNC programi koje priprema tehnolog, kao i dokumentacija proizvođača mašina (dozvoljene vrednosti vibracija, procedure zamene vretena) i katalozi proizvođača reznog alata (dozvoljene brzine rezanja po materijalu; runda 4). Dokumentacija i atesti materijala dobavljača čelika podeljeni su na isečke i smešteni u vektorsku bazu iz koje pretražuje sistem za nacrte radnih instrukcija. U prvoj verziji baza je sadržala i izveštaje o troškovima proizvodnje iz ERP sistema; uklonjeni su jer baza ne nosi ovlašćenja ERP sistema. Ugovori sa kupcima nisu u bazi (runda 4).
 - **Sistem za nacrte radnih instrukcija**: jezički model koji tehnologu piše nacrt radne instrukcije iz opisa dela, mašine i tehničke dokumentacije. Uveden je u dve faze: prvo kao dopuna generisanja pretraživanjem u unapred zadatim koracima, u kojoj program pre generisanja pretraži tehničku dokumentaciju i pronađene isečke doda u kontekst modela, a sada kao AI agent koji pretražuje agentski: tokom rada sam bira šta će i kojim alatom da traži (runda 4).
@@ -44,7 +45,7 @@ Orion Precizni Delovi je izmišljena srednja fabrika (oko 120 zaposlenih) koja p
 
 ### Ljudi i uloge
 - Rukovodilac održavanja.
-- Planer proizvodnje (nedeljni raspored naloga po mašinama, ponedeljkom).
+- Planer proizvodnje (nedeljni raspored naloga po mašinama, ponedeljkom). Pre sastanka zamenskim modelom digitalnog blizanca proverava scenarije rada vretena (runda 4).
 - Operateri mašina. Sertifikat se stiče po tipu mašine: za tip CNC-07 i CNC-09 imaju ga troje operatera, a u drugoj smeni radi samo jedan od njih.
 - Tehnolog.
 - Kontrolor kvaliteta.
@@ -53,6 +54,7 @@ Orion Precizni Delovi je izmišljena srednja fabrika (oko 120 zaposlenih) koja p
 - Direktor proizvodnje.
 - Inženjer za AI sisteme: održava sistem za dijagnostiku kvarova i MCP servere i prati njihov rad na platformi za praćenje.
 - Inženjer za AI sisteme takođe održava simulator unutrašnjeg transporta i uči politiku raspoređivanja.
+- Inženjer za AI sisteme održava i digitalni blizanac vretena: pokreće simulacije, uči zamenski i hibridni model i proverava blizanca posle svake promene na vretenu (runda 4).
 - Rukovodilac skladišta: odgovara za skladište i unutrašnji transport. Odobrava puštanje nove verzije politike raspoređivanja i može u svakom trenutku da preuzme ručno raspoređivanje.
 
 ### Procesi
@@ -96,6 +98,7 @@ Sistem za prediktivno održavanje procenjuje verovatnoću otkaza vretena CNC-07 
 - Korisnik: rukovodilac održavanja.
 - Ograničenje: u skladištu postoji samo jedno rezervno vreteno za taj tip.
 - Metrika uspeha: funkcija cilja, odnosno zbir ugovornih kazni (zastoj se iskazuje kroz dane kašnjenja), oštećenja alata i troška preuranjene zamene vretena.
+- Procenu istrošenosti ležaja i preostalog korisnog veka daje digitalni blizanac vretena. Procena preostalog veka meri se asimetričnom metrikom greške, jer kasna procena košta više od rane (runda 4).
 
 ### Dijagnostika kvara i priprema servisnog naloga (agentski AI sistem)
 Kada sistem za prediktivno održavanje upozori na rizik otkaza ili operater prijavi kvar, rukovodilac održavanja zadaje sistemu za dijagnostiku kvarova da utvrdi verovatan uzrok i pripremi nacrt servisnog naloga. Sistem sam prikuplja očitavanja, tehničku dokumentaciju, evidenciju otkaza i servisa i stanje zaliha, a rukovodilac pregleda nacrt i odobrava nalog.
