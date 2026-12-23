@@ -14,3 +14,4 @@ Politika upravljanja AGV vozilom u fabrici [[Orion Precizni Delovi]] uči da skr
 ## Napomene
 - García i Fernández razlikuju dva pristupa: izmena kriterijuma optimalnosti uvođenjem faktora bezbednosti i izmena procesa istraživanja uz spoljno znanje ili meru rizika.
 - Ograničenja važe u modelu na kome se uči, pa ne garantuju bezbednost u hali ([[Jaz između simulacije i stvarnosti|jaz između simulacije i stvarnosti]]). Uspeh se meri [[Stopa kršenja ograničenja|stopom kršenja ograničenja]].
+- Granica se primenjuje na očekivanu kumulativnu cenu kroz celu epizodu (vožnju), ne na svaki pojedinačni korak — to je razlika u odnosu na [[Bezbednosni filter akcija|bezbednosni filter akcija]], koji zabranjuje opasnu akciju u svakom koraku. Ako nijedan korak tokom učenja ne zadovoljava ograničenje, politika se i dalje trenira: optimizacija samo dodatno kažnjava kršenja, bez garancije da će ograničenje biti ispunjeno.
